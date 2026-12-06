@@ -1,0 +1,73 @@
+# gamer520 广告 / 追踪拦截规则
+# 普通行 = 域名（含所有子域名），以 * 开头 = URL 片段，@@ = 始终放行
+# 修改后重新打包即可生效。
+
+# ---- 统计 / 追踪 ----
+google-analytics.com
+googletagmanager.com
+googlesyndication.com
+googleadservices.com
+doubleclick.net
+adservice.google.com
+pagead2.googlesyndication.com
+tpc.googlesyndication.com
+hm.baidu.com
+cnzz.com
+umeng.com
+umengcloud.com
+mc.yandex.ru
+hotjar.com
+clarity.ms
+adsrvr.org
+# ---- 广告联盟 ----
+adsterra.com
+popads.net
+popcash.net
+propellerads.com
+onclickads.net
+clickadu.com
+exoclick.com
+juicyads.com
+trafficjunky.net
+adnxs.com
+rubiconproject.com
+pubmatic.com
+openx.net
+criteo.com
+taboola.com
+outbrain.com
+mgid.com
+revcontent.com
+zergnet.com
+cpro.baidu.com
+pos.baidu.com
+cbjs.baidu.com
+tanx.com
+alimama.com
+mmstat.com
+gdt.qq.com
+e.qq.com
+admaster.com.cn
+miaozhen.com
+adroll.com
+media.net
+serving-sys.com
+sizmek.com
+smartadserver.com
+adform.net
+yieldmo.com
+sharethrough.com
+teads.tv
+spotxchange.com
+# ---- URL 片段 ----
+*adsbygoogle*
+*/adserver/*
+*/advert/*
+*/adframe*
+*/popunder*
+*ad_type=*
+*adzone=
+# ---- 始终放行 ----
+@@gamer520.com
+@@gamers520.com
+@@qrserver.com

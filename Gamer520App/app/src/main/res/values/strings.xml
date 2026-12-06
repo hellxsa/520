@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">520游戏库</string>
+    <string name="home_url">https://www.gamer520.com/</string>
+    <string name="auto_scan">自动识别二维码</string>
+    <string name="auto_copy">识别后自动复制链接</string>
+    <string name="adblock">屏蔽广告</string>
+    <string name="rescan">重新扫描二维码</string>
+    <string name="copy_all">复制全部链接</string>
+    <string name="open_in_browser">用浏览器打开</string>
+    <string name="share_page">分享本页</string>
+    <string name="about">关于</string>
+</resources>

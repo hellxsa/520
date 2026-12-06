@@ -1,0 +1,21 @@
+# 构建缓存 / 本地 SDK 工具链（体积巨大，不入库）
+.gradle-home/
+android-sdk/
+tools/
+**/.gradle/
+**/build/
+**/node_modules/
+
+# 压缩包与二进制
+*.zip
+*.apk
+
+# 签名与密钥（含密码，严禁提交）
+keystore.properties
+local.properties
+*.jks
+*.keystore
+
+# 日志
+*.log
+build-log.txt
