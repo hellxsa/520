@@ -16,6 +16,10 @@ local.properties
 *.jks
 *.keystore
 
+# 编译产物（qtest 的 javac 输出）
+*.class
+qtest/out/
+
 # 日志
 *.log
 build-log.txt
